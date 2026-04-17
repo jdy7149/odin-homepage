@@ -23,5 +23,19 @@
     "webpack-cli": "^6.0.1",
     "webpack-dev-server": "^5.2.2",
     "webpack-merge": "^6.0.1"
-  }
+  },
+  "name": "odin-homepage",
+  "version": "1.0.0",
+  "description": "### 1. Create repository using this template Click **\"Use this template\"** on GitHub and create your own repository.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jdy7149/odin-homepage.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jdy7149/odin-homepage/issues"
+  },
+  "homepage": "https://github.com/jdy7149/odin-homepage#readme"
 }
