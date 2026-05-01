@@ -2,6 +2,8 @@
 
 **Project:** Homepage from [The Odin Project](https://www.theodinproject.com/lessons/node-path-advanced-html-and-css-homepage)
 
+Quite responsive.
+
 [🔗 Live Preview](https://jdy7149.github.io/odin-homepage/)
 
 ---
