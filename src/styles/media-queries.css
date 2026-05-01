@@ -9,12 +9,26 @@
     margin: 144px 96px 48px 96px;
   }
 
-  .header > img {
+  .image-wrapper {
     float: left;
     width: 55%;
     height: 350px;
     margin: -96px 15px 0px -48px;
-  } 
+  }
+
+  .image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .image-wrapper p {
+    top: 0;
+    right: 0;
+    transform: translateX(85%);
+    white-space: nowrap;
+    font-size: 3.5rem;
+  }
   
   .intro {
     padding: 64px 24px 36px 24px;
@@ -75,7 +89,8 @@
 @media screen and (min-width: 1025px) {
   /* Header */
   .header-bg {
-    clip-path: polygon(0% 0%, 100% 0%, 100% 60%, 0% 100%);
+    height: 105%;
+    clip-path: polygon(0% 0%, 100% 0%, 100% 50%, 0% 100%);
   }
 
   .header {
@@ -84,10 +99,18 @@
     align-items: center;
   }
 
-  .header > img {
+  .image-wrapper {
     width: 40%;
     height: 560px;
     flex-shrink: 0;
+  }
+
+  .image-wrapper p {
+    font-size: 4rem;
+    text-align: center;
+    left: 0;
+    bottom: 0;
+    width: 100%;
   }
 
   .intro {

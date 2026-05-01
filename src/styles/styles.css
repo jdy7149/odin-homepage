@@ -34,11 +34,25 @@ body {
   text-align: center;
 }
 
-.header > img {
-  width: 100%;
+.image-wrapper {
   height: 500px;
+  position: relative;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   box-shadow: 2px 2px 8px var(--shadow-clr-gray);
+}
+
+.image-wrapper p {
+  position: absolute;
+  bottom: 0px;
+  left: 16px;
+  color: white;
+  font-size: 5rem;
+  font-weight: 500;
 }
 
 .intro {
