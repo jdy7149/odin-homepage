@@ -1,0 +1,177 @@
+:root {
+  --bg-clr-cyan: #0092b8;
+  --shadow-clr-gray: rgba(0, 0, 0, 0.25);
+  --min-item-width: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+.icons {
+  display: flex;
+}
+
+/* Header */
+.header-bg {
+  position: absolute;
+  inset: 0;
+  background-color: var(--bg-clr-cyan);
+  clip-path: polygon(0% 0%, 100% 0%, 100% 40%, 0% 80%);
+}
+
+.header {
+  position: relative;
+  min-height: 400px;
+  margin: 24px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  font-weight: 500;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.header > img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  box-shadow: 2px 2px 8px var(--shadow-clr-gray);
+}
+
+.intro {
+  padding: 8px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.intro p {
+  font-size: 1.15rem;
+  margin-bottom: 48px;
+}
+
+.intro .icons {
+  justify-content: center;
+  gap: 32px;
+}
+
+.intro .icons img {
+  width: 35px;
+  height: 35px;
+}
+
+/* Main */
+.main {
+  margin: 24px 24px 96px 24px;
+}
+
+.main h1 {
+  font-size: 2.5rem;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(var(--min-item-width), 1fr));
+  gap: 36px;
+  grid-auto-rows: 1fr;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  box-shadow: 1px 1px 5px var(--shadow-clr-gray);
+}
+
+.card > img {
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+}
+
+.card-wrapper {
+  padding: 16px 24px;
+}
+
+.caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.card .icons {
+  gap: 16px;
+}
+
+.card .icons img {
+  width: 25px;
+  height: 25px;
+}
+
+.description p {
+  color: gray;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--bg-clr-cyan);
+  color: white;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  margin: 24px 24px 96px 24px;
+  padding-top: 16px;
+  flex: 1;
+  gap: 24px;
+}
+
+.contact h1 {
+  font-size: 2.5rem;
+  font-weight: 500;
+  align-self: center;
+}
+
+.contact p {
+  font-size: 1.3rem;
+}
+
+.contact .icons {
+  gap: 24px;
+  justify-content: center;
+}
+
+.contact .icons img {
+  width: 35px;
+  height: 35px;
+}
+
+.info {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.info p {
+  overflow-wrap: anywhere;
+}
+
+.info img {
+  width: 25px;
+  height: 25px;
+  filter: invert(1);
+  display: none;
+}
+
+.footer > img {
+  width: 100%;
+  height: auto;
+}
