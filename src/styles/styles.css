@@ -39,11 +39,16 @@ body {
   position: relative;
 }
 
+.image-wrapper picture {
+  width: 100%;
+  height: 100%;
+  box-shadow: 2px 2px 8px var(--shadow-clr-gray);
+}
+
 .image-wrapper img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  box-shadow: 2px 2px 8px var(--shadow-clr-gray);
 }
 
 .image-wrapper p {
@@ -188,4 +193,6 @@ body {
 .footer > img {
   width: 100%;
   height: auto;
+  object-fit: cover;
 }
+
