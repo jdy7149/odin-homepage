@@ -1,0 +1,146 @@
+/* Tablets */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  /* Header */
+  .header-bg {
+    clip-path: polygon(0% 0%, 100% 0%, 100% 40%, 0% 85%);
+  }
+
+  .header {
+    margin: 144px 96px 48px 96px;
+  }
+
+  .header > img {
+    float: left;
+    width: 55%;
+    height: 350px;
+    margin: -96px 15px 0px -48px;
+  } 
+  
+  .intro {
+    padding: 64px 24px 36px 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    display: block;
+  }
+
+  .intro > .icons {
+    justify-content: flex-end;
+  }
+
+  /* Main */
+  .main {
+    margin: 24px 96px 120px 96px;
+  }
+
+  .main h1 {
+    text-align: initial;
+  }
+
+  .cards {
+    --min-item-width: calc(50% - 18px);
+  }
+
+  /* Footer */
+  .footer {
+    display: flex;
+  }
+
+  .footer > img {
+    width: 40%;
+    margin: 48px 32px 64px 48px;
+    flex-shrink: 0;
+  }
+
+  .contact {
+    margin: 36px 16px 96px 64px;
+  }
+
+  .contact h1 {
+    align-self: flex-start;
+  }
+
+  .contact p {
+    font-size: 1.1rem;
+  }
+
+  .contact .icons {
+    justify-content: flex-start;
+  }
+
+  .info img {
+    display: inline-block;
+  }
+}
+
+/* Laptops and Desktops */
+@media screen and (min-width: 1025px) {
+  /* Header */
+  .header-bg {
+    clip-path: polygon(0% 0%, 100% 0%, 100% 60%, 0% 100%);
+  }
+
+  .header {
+    margin: 48px 64px;
+    display: flex;
+    align-items: center;
+  }
+
+  .header > img {
+    width: 40%;
+    height: 560px;
+    flex-shrink: 0;
+  }
+
+  .intro {
+    max-width: 720px;
+    padding: 32px 24px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  }
+
+  .intro h1 {
+    align-self: flex-start;
+  }
+
+  .intro .icons {
+    align-self: flex-end;
+  }
+
+  /* Main */
+  .main {
+    margin: 24px 64px 96px 64px;
+  }
+
+  .main h1 {
+    text-align: start;
+  }
+
+  .cards {
+    --min-item-width: calc(33.33% - 24px);
+  }
+
+  /* Footer */
+  .footer {
+    display: flex;
+  }
+
+  .footer > img {
+    width: 50%;
+    margin: 48px 64px;
+    flex-shrink: 0;
+  }
+
+  .contact {
+    margin: 48px 64px 120px 64px;
+  }
+
+  .contact h1 {
+    align-self: flex-start;
+  }
+
+  .contact .icons {
+    justify-content: flex-start;
+  }
+
+  .info img {
+    display: inline-block;
+  }
+}
